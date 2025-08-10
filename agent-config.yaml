@@ -1,5 +1,5 @@
 infisical:
-  address: "https://app.infisical.com/"
+  address: "https://vault.prod/"
 auth:
   type: "universal-auth"
   config:

@@ -32,7 +32,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-const DEFAULT_INFISICAL_CLOUD_URL = "https://app.infisical.com"
+const DEFAULT_INFISICAL_CLOUD_URL = "https://vault.prod"
 
 // duration to reduce from expiry of dynamic leases so that it gets triggered before expiry
 const DYNAMIC_SECRET_PRUNE_EXPIRE_BUFFER = -15
